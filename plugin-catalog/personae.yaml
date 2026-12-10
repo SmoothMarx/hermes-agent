@@ -6,15 +6,15 @@
 # the same sha, so they move with it.
 name: personae
 repo: https://github.com/SmoothMarx/personae
-sha: 74f609f5091686f16d1b942a6c58f97d25fc71f8
+sha: 9f8ab9abca3d4579786cc105bd93ca0cadfac6d4
 description: "A messenger-style roster for Hermes Desktop, as a pane beside the chat: one row per profile with its live sessions, per-profile colour, status lights, search, groups, multi-select and an Apropos beta that starts a new session already knowing the ones you picked; reachable by a ⌘⌥P chord, the command palette, a titlebar button and a status-bar item. Disclosure — a Desktop pane over all your local profiles: it reads each profile's sessions, cron jobs and settings through the app's own gateway requests and, only when you click, deletes or archives sessions (deletes ask first), runs, edits or disables cron jobs, and edits profile settings; Apropos creates a session with a hidden pointer message naming the sessions you picked; pins are written to the app's store and remembered locally but never read back; no third-party calls or telemetry — the only sockets are your own gateway's, plus the optional Screen pane's display stream from that profile's own host."
 maintainer: SmoothMarx
 tier: community
 category: desktop
-version: "2.18.1"
-image: https://raw.githubusercontent.com/SmoothMarx/personae/74f609f5091686f16d1b942a6c58f97d25fc71f8/assets/personae-pane.png
+version: "2.18.2"
+image: https://raw.githubusercontent.com/SmoothMarx/personae/9f8ab9abca3d4579786cc105bd93ca0cadfac6d4/assets/personae-pane.png
 screenshots:
-  - https://raw.githubusercontent.com/SmoothMarx/personae/74f609f5091686f16d1b942a6c58f97d25fc71f8/assets/personae-pane.png
+  - https://raw.githubusercontent.com/SmoothMarx/personae/9f8ab9abca3d4579786cc105bd93ca0cadfac6d4/assets/personae-pane.png
 platforms: [linux, macos, windows]
 capabilities:
   provides_tools: []
